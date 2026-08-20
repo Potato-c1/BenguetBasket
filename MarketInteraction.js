@@ -396,7 +396,6 @@ function updateCart() {
 
                 <div class="cart-item-name">
 
-                    ${item.image}
                     ${item.name}
 
                 </div>
